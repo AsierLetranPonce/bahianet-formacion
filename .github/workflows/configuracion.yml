@@ -1,7 +1,3 @@
-git checkout main
-git pull origin main
-
-cat << 'EOF' > .github/workflows/configuracion.yml
 name: Configuracion de formacion
 on:
   workflow_dispatch:
